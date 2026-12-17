@@ -1,0 +1,17 @@
+Package: com.example.kufar6
+Name: Kufar
+Version: 1.4-1+debug
+Section: Utilities
+Maintainer: Kufar6
+Author: Kufar6
+Depends: firmware (>= 6.0)
+Architecture: iphoneos-arm
+Filename: ./debs/com.example.kufar6_1.4-1+debug_iphoneos-arm.deb
+Size: 372252
+Installed-Size: 1172
+MD5sum: f97efa6f16eff25bd748074a81752513
+SHA1: abad6cf0119305aee0069033d8fea0bdafdea880
+SHA256: d2476398d6367fa727dbc8aa9b623cd87abcb304d5e46f85b872203b4b89869e
+Description: Неофициальный клиент Kufar для iOS 6.1.2
+Depiction: https://konsglus-lab.github.io/legacyIOSBYapps/depictions/?p=com.example.kufar6
+

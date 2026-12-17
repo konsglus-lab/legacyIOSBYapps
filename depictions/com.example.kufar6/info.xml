@@ -1,0 +1,25 @@
+<package>
+	<id>com.example.kufar6</id>
+	<name>Kufar</name>
+	<version>1.4-1+debug</version>
+	<compatibility>
+		<firmware>
+			<miniOS>6.0</miniOS>
+		</firmware>
+	</compatibility>
+	<dependencies>
+		<package>firmware (>= 6.0)</package>
+	</dependencies>
+	<shortDescription>Неофициальный клиент Kufar для iOS 6.1.2</shortDescription>
+	<descriptionlist>
+		<description>Неофициальный клиент Kufar для iOS 6.1.2.</description>
+		<description>Приложение для iPhone (armv7), работает на iOS 6.0 и новее.</description>
+	</descriptionlist>
+	<screenshots>
+	</screenshots>
+	<changelog>
+		<change>Версия 1.4-1+debug</change>
+	</changelog>
+	<links>
+	</links>
+</package>
