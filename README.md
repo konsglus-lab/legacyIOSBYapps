@@ -49,4 +49,4 @@ git push -u origin main
 
 | Пакет | Версия | Описание |
 |---|---|---|
-| `com.example.kufar6` (Kufar) | 1.4-1+debug | Неофициальный клиент Kufar для iOS 6.1.2 |
+| `com.example.kufar6` (Kufar) | 1.0-preRelese-1+debug | Неофициальный клиент Kufar для iOS 6.1.2 |

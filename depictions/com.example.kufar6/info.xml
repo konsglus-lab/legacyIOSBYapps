@@ -1,7 +1,7 @@
 <package>
 	<id>com.example.kufar6</id>
 	<name>Kufar</name>
-	<version>1.4-1+debug</version>
+	<version>1.0-preRelese-1+debug</version>
 	<compatibility>
 		<firmware>
 			<miniOS>6.0</miniOS>
@@ -18,7 +18,7 @@
 	<screenshots>
 	</screenshots>
 	<changelog>
-		<change>Версия 1.4-1+debug</change>
+		<change>Версия 1.0-preRelese-1+debug</change>
 	</changelog>
 	<links>
 	</links>
